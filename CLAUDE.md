@@ -10,7 +10,8 @@ Pages injects the Primer theme. English only.
 - Internal links go through `| relative_url`.
 - Logos in `assets/img/logo/`: SVG originals `fluxs-symbol.svg`, `fluxs-logo-horizontal.svg`,
   `fluxs-logo-vertical.svg` (do not edit). The header uses the symbol (`fluxs-mark.svg`, trimmed) next to the
-  FLUXS wordmark as HTML text. `fluxs-mark.svg`, `apple-touch-icon.png` and `fluxs-og.png` are derived with
+  FLUXS wordmark as HTML text. The tab icon is `fluxs-favicon.svg` (navy arrows turn white in dark mode),
+  with `/favicon.ico` as fallback. `fluxs-mark.svg`, `fluxs-favicon.svg`, `apple-touch-icon.png` and `fluxs-og.png` are derived with
   `python3 tools/make_logos.py`; favicons (`favicon-32.png`, `favicon-180.png`, `/favicon.ico`) are copied
   from the designer's kit in `LOGOS/` (SVG, PNG, PDF, not published on the site). Logo colors: navy `#1B2A4A`
   (`--blue`), maroon `#822433`.
@@ -18,6 +19,7 @@ Pages injects the Primer theme. English only.
   (maroon `#822433`, ink, muted, line, panel). The only JS is `assets/js/flow.js` (home hero canvas).
 - `noindex: true` in `_config.yml` keeps the site out of search engines during the preview phase;
   set it to false only when the user says the site is launched.
+- Tab titles: "Page | FLUXS", home just "FLUXS" (`<title>` in the layout, `{% seo title=false %}`).
 - Home page is only the hero: no content that repeats other pages. No News page.
 - CSS/JS links carry `?v={{ site.time }}` for cache busting; keep it on any new asset link.
 - Team links are icons (`assets/img/icons/`: Sapienza seal, ORCID iD); no emails on the Team page.
