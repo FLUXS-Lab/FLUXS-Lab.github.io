@@ -10,7 +10,7 @@ Pages injects the Primer theme. English only.
 - Internal links go through `| relative_url`.
 - Logos in `assets/img/logo/`: SVG originals `fluxs-symbol.svg`, `fluxs-logo-horizontal.svg`,
   `fluxs-logo-vertical.svg` (do not edit). The header uses the symbol (`fluxs-mark.svg`, trimmed) next to the
-  FLUXS wordmark as HTML text. The tab icon is `fluxs-favicon.svg` (navy arrows turn white in dark mode),
+  FLUXS wordmark as HTML text. The tab icon is `fluxs-favicon.svg` (all arrows turn white in dark mode),
   with `/favicon.ico` as fallback. `fluxs-mark.svg`, `fluxs-favicon.svg`, `apple-touch-icon.png` and `fluxs-og.png` are derived with
   `python3 tools/make_logos.py`; favicons (`favicon-32.png`, `favicon-180.png`, `/favicon.ico`) are copied
   from the designer's kit in `LOGOS/` (SVG, PNG, PDF, not published on the site). Logo colors: navy `#1B2A4A`

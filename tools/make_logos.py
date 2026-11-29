@@ -4,7 +4,7 @@ Originals (as provided, do not edit), in assets/img/logo/: fluxs-symbol.svg, flu
 fluxs-logo-vertical.svg. favicon-32.png, favicon-180.png and /favicon.ico come from the designer's kit
 (LOGOS/, also as provided) and are copied, not generated.
 Generated here: fluxs-mark.svg (symbol trimmed to the drawing, for the header), fluxs-favicon.svg
-(tab icon, white arrows in dark mode), apple-touch-icon.png and
+(tab icon, all arrows white in dark mode), apple-touch-icon.png and
 fluxs-og.png (link previews), both on the cream background.
 Run from the repo root on macOS (uses `sips` to rasterize):  python3 tools/make_logos.py   Needs Pillow.
 """
@@ -61,10 +61,10 @@ mark = re.sub(r'viewBox="[^"]*" width="[^"]*" height="[^"]*"',
               'viewBox="%.2f %.2f %.2f %.2f" width="%d" height="%d"' % (*box, w, h), src, count=1)
 open(D + "fluxs-mark.svg", "w").write(mark)
 
-# Browser-tab icon: the square symbol, with the navy arrows turned white when the browser is in dark
+# Browser-tab icon: the square symbol, with all arrows turned white when the browser is in dark
 # mode (navy on a dark tab strip is almost invisible). Chrome, Edge and Firefox use this; Safari falls
 # back to /favicon.ico.
-dark = '<style>@media (prefers-color-scheme: dark) { [fill="#1B2A4A"] { fill: #FFFFFF; } }</style>'
+dark = '<style>@media (prefers-color-scheme: dark) { [fill] { fill: #FFFFFF; } }</style>'
 open(D + "fluxs-favicon.svg", "w").write(re.sub(r'(<svg[^>]*>)', lambda m: m.group(1) + dark, src, count=1))
 
 # Apple touch icon: symbol on cream (iOS does not do transparency).
