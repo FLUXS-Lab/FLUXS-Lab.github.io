@@ -222,3 +222,7 @@ h3 { font-weight: 600; font-size: 1.3rem; margin: 0 0 .4rem; }
 .footer-right { display: flex; flex-direction: column; align-items: flex-end; gap: .9rem; }
 .footer-sapienza { display: block; height: 52px; width: auto; }
 @media (max-width: 720px) { .footer-right { align-items: flex-start; } }
+.theses h4 { margin: 1.1rem 0 .4rem; font-family: var(--display); font-size: .95rem; }
+.thesis-topics { margin: 0 0 1rem; padding-left: 1.2rem; }
+.thesis-topics li { margin: .15rem 0; }
+.thesis-topics li::marker { color: var(--maroon); }
