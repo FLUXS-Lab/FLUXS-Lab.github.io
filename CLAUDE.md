@@ -15,6 +15,8 @@ Pages injects the Primer theme. English only.
   `python3 tools/make_logos.py`; favicons (`favicon-32.png`, `favicon-180.png`, `/favicon.ico`) are copied
   from the designer's kit in `LOGOS/` (SVG, PNG, PDF, not published on the site). Logo colors: navy `#1B2A4A`
   (`--blue`), maroon `#822433`.
+- `QR/fluxs-qr.svg` and `.png`: QR code to https://fluxs-lab.github.io (navy, error correction H) for posters and slides,
+  not published on the site; regenerate if the domain changes.
 - Design: one CSS file, fonts Archivo (headings) + Source Sans 3 (body), palette tokens in `:root`
   (maroon `#822433`, ink, muted, line, panel). The only JS is `assets/js/flow.js` (home hero canvas).
 - `noindex: true` in `_config.yml` keeps the site out of search engines during the preview phase;

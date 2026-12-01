@@ -65,3 +65,4 @@ exclude:
   - vendor
   - tools
   - LOGOS
+  - QR
