@@ -23,3 +23,10 @@ dynamics.
 
 </aside>
 </div>
+
+## How to reach the lab
+
+<figure class="map">
+  <img src="{{ '/assets/img/map/campus-map.png' | relative_url }}" alt="Map of the San Pietro in Vincoli campus, Via Eudossiana 18: the lab entrance is on the east side of building E (RM035)" loading="lazy" width="1032" height="1086">
+  <figcaption>San Pietro in Vincoli campus, Via Eudossiana 18. The lab entrance (red dot) is in building E (RM035). Nearest metro stations: Colosseo and Cavour (line B).</figcaption>
+</figure>
