@@ -53,11 +53,12 @@ nav:
     url: /contact/
 
 markdown: kramdown
-# Preview phase: ask search engines not to index the site. Set to false at launch.
-noindex: true
+# true asks search engines not to index the site (used during the preview phase). Launched on 2026-12-01.
+noindex: false
 theme: null  # no default GitHub Pages theme; we use our own layouts and CSS
 plugins:
   - jekyll-seo-tag
+  - jekyll-sitemap
 
 exclude:
   - README.md

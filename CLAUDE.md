@@ -19,8 +19,8 @@ Pages injects the Primer theme. English only.
   not published on the site; regenerate if the domain changes.
 - Design: one CSS file, fonts Archivo (headings) + Source Sans 3 (body), palette tokens in `:root`
   (maroon `#822433`, ink, muted, line, panel). The only JS is `assets/js/flow.js` (home hero canvas).
-- `noindex: true` in `_config.yml` keeps the site out of search engines during the preview phase;
-  set it to false only when the user says the site is launched.
+- The site is launched and indexed (`noindex: false` in `_config.yml` since 2026-12-01); `jekyll-sitemap`
+  generates `/sitemap.xml` and `/robots.txt`.
 - Tab titles: "Page | FLUXS", home just "FLUXS" (`<title>` in the layout, `{% seo title=false %}`).
 - Home page is only the hero: no content that repeats other pages. No News page.
 - CSS/JS links carry `?v={{ site.time }}` for cache busting; keep it on any new asset link.
