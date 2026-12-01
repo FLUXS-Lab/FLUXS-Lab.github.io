@@ -226,3 +226,7 @@ h3 { font-weight: 600; font-size: 1.3rem; margin: 0 0 .4rem; }
 .thesis-topics { margin: 0 0 1rem; padding-left: 1.2rem; }
 .thesis-topics li { margin: .15rem 0; }
 .thesis-topics li::marker { color: var(--maroon); }
+
+/* Gallery */
+.gallery { display: grid; grid-template-columns: repeat(auto-fill, minmax(300px, 1fr)); gap: 28px; }
+.gallery .photo { margin: 0; }

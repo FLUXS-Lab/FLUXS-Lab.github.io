@@ -1,0 +1,12 @@
+---
+layout: page
+title: Gallery
+lead: Photos from our experiments and facilities.
+permalink: /gallery/
+---
+{% comment %}Photos shown on Research and Facilities, plus gallery-only ones in _data/gallery.yml (same fields).{% endcomment %}
+<div class="gallery">
+  {% for r in site.data.research %}{% if r.photo %}{% include photo.html photo=r.photo %}{% endif %}{% endfor %}
+  {% for f in site.data.facilities %}{% for ph in f.photos %}{% include photo.html photo=ph %}{% endfor %}{% endfor %}
+  {% for ph in site.data.gallery %}{% include photo.html photo=ph %}{% endfor %}
+</div>
