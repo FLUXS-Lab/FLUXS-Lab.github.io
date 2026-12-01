@@ -33,6 +33,8 @@ highlight_authors:
   - M. Moradi
 
 nav:
+  - title: Home
+    url: /
   - title: Research
     url: /research/
   - title: Facilities
